@@ -1,0 +1,21 @@
+periodo,carrera,estudiantes_matriculados,asignaturas_inscritas,asignaturas_aprobadas,promedio_general,estado_permanencia
+2025-1,Tecnologías de la Información,120,480,402,8.35,Activa
+2025-1,Administración,150,600,492,8.1,Activa
+2025-1,Derecho,135,540,421,7.92,Activa
+2025-1,Ingeniería Industrial,110,440,365,8.22,Activa
+2025-2,Tecnologías de la Información,128,512,438,8.48,Activa
+2025-2,Administración,155,620,510,8.18,Activa
+2025-2,Derecho,140,560,430,7.98,Activa
+2025-2,Ingeniería Industrial,116,464,389,8.31,Activa
+2026-1,Tecnologías de la Información,132,528,456,8.56,Activa
+2026-1,Administración,160,640,532,8.25,Activa
+2026-1,Derecho,145,580,451,8.05,Activa
+2026-1,Ingeniería Industrial,121,484,410,8.39,Activa
+2026-2,Tecnologías de la Información,138,552,480,8.62,Activa
+2026-2,Administración,164,656,548,8.32,Activa
+2026-2,Derecho,149,596,466,8.12,Activa
+2026-2,Ingeniería Industrial,126,504,430,8.45,Activa
+2025-1,Psicología,100,400,326,8.05,Activa
+2025-2,Psicología,104,416,342,8.14,Activa
+2026-1,Psicología,108,432,358,8.23,Activa
+2026-2,Psicología,112,448,376,8.3,Activa

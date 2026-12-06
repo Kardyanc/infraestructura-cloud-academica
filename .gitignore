@@ -5,6 +5,5 @@ venv/
 .env
 *.pem
 .aws/
-outputs/*
 cloud_storage/*
 .ipynb_checkpoints/
