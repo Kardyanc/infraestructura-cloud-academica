@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.pem
+.aws/
+outputs/*
+cloud_storage/*
+.ipynb_checkpoints/
